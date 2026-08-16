@@ -1,0 +1,82 @@
+{
+  "name": "@sixty-sh/node",
+  "version": "0.3.0",
+  "type": "module",
+  "description": "Zero-config drift detection agent for Node services",
+  "license": "MIT",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./env": "./src/env.js",
+    "./transform": "./src/transform/index.js",
+    "./babel": "./src/transform/babel-plugin.js",
+    "./sketch": "./src/sketch.js",
+    "./fingerprint": "./src/fingerprint.js",
+    "./register": "./src/register.js",
+    "./hooks": "./src/hooks.js"
+  },
+  "files": [
+    "src",
+    "types"
+  ],
+  "scripts": {
+    "test": "node --test \"test/*.test.js\""
+  },
+  "dependencies": {
+    "@sixty-sh/core": "^0.2.0"
+  },
+  "peerDependencies": {
+    "@babel/core": "^7.0.0",
+    "@prisma/client": "*",
+    "mongodb": "*",
+    "mysql2": "*",
+    "pg": "*",
+    "postgres": "*",
+    "unplugin": "^2.0.0"
+  },
+  "peerDependenciesMeta": {
+    "pg": {
+      "optional": true
+    },
+    "mysql2": {
+      "optional": true
+    },
+    "mongodb": {
+      "optional": true
+    },
+    "postgres": {
+      "optional": true
+    },
+    "@prisma/client": {
+      "optional": true
+    },
+    "@babel/core": {
+      "optional": true
+    },
+    "unplugin": {
+      "optional": true
+    }
+  },
+  "types": "./types/index.d.ts",
+  "devDependencies": {
+    "@babel/core": "^7.26.0",
+    "@prisma/adapter-pg": "^7.9.1",
+    "@prisma/client": "^7.9.1",
+    "@prisma/client-runtime-utils": "^7.9.1",
+    "mongodb": "^7.5.0",
+    "mysql2": "^3.23.3",
+    "postgres": "^3.4.9",
+    "prisma": "^7.9.1",
+    "unplugin": "^2.1.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sixty-sh/sixty-node.git"
+  },
+  "homepage": "https://github.com/sixty-sh/sixty-node#readme",
+  "publishConfig": {
+    "access": "public"
+  }
+}

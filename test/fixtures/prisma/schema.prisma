@@ -1,0 +1,19 @@
+// Fixture schema for the Prisma integration test. Generated client is gitignored;
+// run `pnpm test:prisma-setup` from the repo root to create it.
+generator client {
+  provider = "prisma-client-js"
+  output   = "../prisma-client"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model SixtyItOrder {
+  id     Int    @id @default(autoincrement())
+  status String
+  email  String
+  total  Int    @default(0)
+
+  @@map("sixty_it_orders")
+}
